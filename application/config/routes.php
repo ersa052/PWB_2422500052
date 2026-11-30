@@ -66,3 +66,21 @@ $route['admin/produk'] = 'administrator/Produk_controller/index';
 $route['admin/produk/tambah'] = 'administrator/Produk_controller/tambah_produk';
 $route['admin/produk/ubah/(:num)'] = 'administrator/Produk_controller/ubah_produk/$1';
 $route['admin/produk/hapus/(:num)'] = 'administrator/Produk_controller/hapus_produk/$1';
+# admin ongkir
+$route['admin/ongkir'] = 'administrator/Ongkir2422500052_controller/index';
+$route['admin/ongkir/tambah'] = 'administrator/Ongkir2422500052_controller/tambah_ongkir';
+$route['admin/ongkir/hapus/(:num)'] = 'administrator/Ongkir2422500052_controller/hapus_ongkir/$1';
+$route['admin/ongkir/ubah/(:num)'] = 'administrator/Ongkir2422500052_controller/ubah_ongkir/$1';
+#pelanggan
+$route['login'] = 'pelanggan_controller/login';
+$route['register'] = 'pelanggan_controller/register';
+$route['logout'] = 'pelanggan_controller/logout';
+$route['profil'] = 'pelanggan_controller/profil';
+#ecom
+$route['produk'] = 'produk_controller/detail';
+$route['produk/(:num)'] = 'produk_controller/detail/$1';
+#Keranjang
+$route['keranjang'] = 'keranjang_controller/index';
+$route['keranjang/tambah'] = 'keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';

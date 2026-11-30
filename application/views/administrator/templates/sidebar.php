@@ -59,6 +59,13 @@
             </ul>
           </li>
           <li class="nav-item">
+                <a href="<?= base_url('admin/ongkir') ?>" class="nav-link">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Ongkir</p>
+                </a>
+              </li>
+            </ul>
+          <li class="nav-item">
             <a href="<?= base_url('admin/logout') ?>" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
               <p>
